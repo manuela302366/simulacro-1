@@ -13,41 +13,44 @@
 <body class= "min-h-screen bg-white font-body text-d-grey">
 
 <!-- Encabezado -->
- <header class=" w-full bg-silver:#f5f7fa font-body text-d-grey flex justify-between items-center px-8 py-4">
-    <a>
-        <img src="./img/Logo.svg" alt="Logo Nexcent">
-    </a>
-    <nav>
-        <ul>
-            <li><a href="#">Home</a></li>
-            <li><a href="#">Service</a></li>
-            <li><a href="#">Feature</a></li>
-            <li><a href="#">Product</a></li>
-            <li><a href="#">Testimonial</a></li>
-            <li><a href="#">FAQ</a></li>
-        </ul>
-    </nav>
-    <div>
-        <ul>
-            <li><a href="#">loging</a></li>
-            <li><a href="#">Sing up</a></li>
-        </ul>   
+ <header class=" w-full bg-silver font-body text-d-grey  backdrop-blur-sm sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-6 flex justify-between items-center h-20">
+        <a href="#" class="flex shrink-0 items-center h-20 w-auto">
+            <img src="./img/Logo.svg" alt="Logo Nexcent">
+        </a>
+        <nav>
+            <ul class="flex gap-12 text-base items-center font-medium">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Service</a></li>
+                <li><a href="#">Feature</a></li>
+                <li><a href="#">Product</a></li>
+                <li><a href="#">Testimonial</a></li>
+                <li><a href="#">FAQ</a></li>
+            </ul>
+        </nav>
+        <div>
+            <ul class="flex gap-4 text-base items-center font-medium">
+                <li><a href="#" class="text-primary font-medium px-4 py-4  hover:text-D-grey ">login</a></li>
+                <li><a href="#" class="bg-primary font-medium px-5 py-2.5 text-white rounded-md hover:bg-D-grey">Sing up</a></li>
+            </ul>   
+        </div>
     </div>
  </header>
 
- <!-- Pie-->
  <main>
-     <!-- Portada hero-->
-    <section> 
-    <div>
-        <h1>Lessons and insights <span>from 8 years</span></h1>
-        <p>Where to grow your business as a photographer: site or social media?</p>
-        <button>Register</button>
-    <div>
-    <div>
-         <img src="./img/hero.svg" alt="Hero Image">
-    </div>
-    </section>
+        <!-- Portada hero-->
+        <section class="w-full bg-silver"> 
+            <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6 py-20">
+                <div>
+                    <h1 class=" font-bold text-4xl sm:text-5xl lg:text-6xl  ">Lessons and insights <span class="text-primary block" >from 8 years</span></h1>
+                    <p class="text-base mb-6">Where to grow your business as a photographer: site or social media?</p>
+                    <a href="#" class="bg-primary font-medium px-5 py-2.5 text-white rounded-md inline-block hover:bg-D-grey">Register</a>
+                </div>
+                <div>
+                    <img src="./img/hero.svg" alt="Hero Image">
+                </div>
+            </div>
+        </section>
 
  <!-- seccion 2 our clients-->
     <section>
