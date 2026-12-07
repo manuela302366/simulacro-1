@@ -619,9 +619,6 @@
     }
   }
   @media (width >= 48rem) {
-    .md\:h-10 {
-      height: calc(var(--spacing) * 10);
-    }
     .md\:w-1\/2 {
       width: calc(1 / 2 * 100%);
     }
@@ -646,14 +643,8 @@
     .lg\:gap-16 {
       gap: calc(var(--spacing) * 16);
     }
-    .lg\:px-1 {
-      padding-inline: var(--spacing);
-    }
     .lg\:px-8 {
       padding-inline: calc(var(--spacing) * 8);
-    }
-    .lg\:px-18 {
-      padding-inline: calc(var(--spacing) * 18);
     }
     .lg\:px-20 {
       padding-inline: calc(var(--spacing) * 20);
