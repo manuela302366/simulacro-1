@@ -10,11 +10,11 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
 </head>
 
-<body class= "min-h-screen bg-white font-body text-d-grey">
+<body class= "min-h-screen bg-white font-body text-d-grey ">
 
 <!-- Encabezado -->
  <header class=" w-full bg-silver font-body text-d-grey  backdrop-blur-sm sticky top-0 z-50">
-    <div class="max-w-7xl mx-auto px-6 flex justify-between items-center h-20">
+    <div class="max-w-7xl mx-auto px-10 flex justify-between items-center h-20">
         <a href="#" class="flex shrink-0 items-center h-20 w-auto">
             <img src="./img/Logo.svg" alt="Logo Nexcent">
         </a>
@@ -40,9 +40,10 @@
  <main>
         <!-- Portada hero-->
         <section class="w-full bg-silver"> 
-            <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6 py-20">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center ">
                 <div>
                     <h1 class=" font-bold text-4xl sm:text-5xl lg:text-6xl  ">Lessons and insights <span class="text-primary block" >from 8 years</span></h1>
+                    <br>
                     <p class="text-base mb-6">Where to grow your business as a photographer: site or social media?</p>
                     <a href="#" class="bg-primary font-medium px-5 py-2.5 text-white rounded-md inline-block hover:bg-D-grey">Register</a>
                 </div>
@@ -53,12 +54,14 @@
         </section>
 
  <!-- seccion 2 our clients-->
-    <section>
-        <div>
-            <h2>Our clients</h2>
-            <p>We have been working with some Fortune 500+ clients</p>
+    <section class= "py-16 bg-white ">        <!-- espacio entre secciones y fondo blanco-->
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 ">
+            <!-- Encabezado centrado -->
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-bold text-D-grey tracking-tight">Our clients</h2>
+            <p class="mt-2 text-sm text-d-grey">We have been working with some Fortune 500+ clients</p>
         </div>
-        <div>
+        <div class="flex flex-wrap items-center justify-center px-15 md:justify-between gap-7 ">
             <img src="./img/ourclients1.svg" alt="Clients Logos">
             <img src="./img/ourclients 2.svg" alt="Clients Logos">
             <img src="./img/ourclients3.svg" alt="Clients Logos"> 
@@ -67,85 +70,138 @@
             <img src="./img/ourclients6.svg" alt="Clients Logos">
             <img src="./img/ourclients7.svg" alt="Clients Logos">
         </div>
+        </div>
     </section>
 
  <!-- seccion 3-->
-    <section>
+    <section class="bg-white py-16">        <!-- espacio entre secciones y fondo blanco-->
+       <!-- 1. DIV NUEVO: Contenedor general para centrar y limitar el ancho -->
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div>
-            <h2>Manage your entire community in a single system</h2>
-            <p>Who is Nextcent suitable for?</p>
+            <h2 class="text-center text-D-grey font-bold text-lg">Manage your entire community <span class="block">in a single system</span></h2>
+            <p class="text-center text-D-grey">Who is Nextcent suitable for?</p>
         </div>
-        <div>
-            <article>
+        <br>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-12">    <!-- crear una cuadrícula adaptable (responsive) que muestra 1 columna en teléfonos móviles y se expande a 3 columnas en pantallas más grandes-->
+
+
+            <article class="bg-white px-6 py-8  text-center flex flex-col items-center">
                 <img src="./img/community 1.svg" alt="">
-                <h3>Membership Organisations</h3>
-                <p>Our membership management software provides full automation of membership renewals and payments</p>
+                <h3 class="text-lg font-bold">Membership Organisations</h3>
+                <p class="text-sm text-D-grey">Our membership management software provides full automation of membership renewals and payments</p>
             </article>
-            <article>
+
+            <article class="bg-white px-6 py-8  text-center flex flex-col items-center">
                 <img src="./img/community 2.svg" alt="">
-                <h3>National Associations</h3>
-                <p>Our membership management software provides full automation of membership renewals and payments</p>
+                <h3 class="text-l font-bold">National Associations</h3>
+                <p class="text-sm text-D-grey">Our membership management software provides full automation of membership renewals and payments</p>
             </article>
-            <article>
+
+            <article class="bg-white px-6 py-8  text-center flex flex-col items-center">
                 <img src="./img/community 3.svg" alt="">
-                <h3>Clubs And Groups</h3>
-                <p>Our membership management software provides full automation of membership renewals and payments</p>
+                <h3 class="text-lg font-bold">Clubs And Groups</h3>
+                <p class="text-sm text-D-grey">Our membership management software provides full automation of membership renewals and payments</p>
             </article>
             </div>
     </section>
 
     
- <!-- seccion 4-->
-<section>
-    <div>
-        <img src="./img/ella y el.svg" alt="">
+<!-- seccion 4 -->
+<section class="bg-white py-16">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-10 lg:gap-16">
+
+    <!-- Columna izquierda: ilustración -->
+    <div class="w-full md:w-1/2 flex justify-center">
+      <img src="./img/ella y el.svg" alt="" class="w-full max-w-md h-auto object-contain" />
     </div>
-    <div>
-        <h2>The unseen of spending three years at Pixelgrade</h2>
-        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed sit amet justo ipsum. Sed accumsan quam vitae est varius fringilla. Pellentesque placerat vestibulum lorem sed porta. Nullam mattis tristique iaculis. Nullam pulvinar sit amet risus pretium auctor. Etiam quis massa pulvinar, aliquam quam vitae, tempus sem. Donec elementum pulvinar odio.</p>
-        <button>Learn more</button>
-    </div> 
- </section>
-   
-    
- <!-- seccion 5-->
-<section>
-    <div>
-        <h2>Helping a local <span>business reinvent itself</span></h2>
-        <p>We reached here with our hard work and dedication</p>
+
+    <!-- Columna derecha: texto y botón -->
+    <div class="w-full md:w-1/2 text-left">
+      <h2 class="text-3xl md:text-4xl font-bold text-D-grey leading-tight">
+        The unseen of spending three years at Pixelgrade
+      </h2>
+      <p class="mt-4 text-sm text-D-grey leading-relaxed">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed sit amet justo ipsum. Sed accumsan quam vitae est varius fringilla. Pellentesque placerat vestibulum lorem sed porta. Nullam mattis tristique iaculis. Nullam pulvinar sit amet risus pretium auctor. Etiam quis massa pulvinar, aliquam quam vitae, tempus sem. Donec elementum pulvinar odio.
+      </p>
+      <button class="mt-8 bg-primary hover:bg-D-grey text-white font-medium text-sm px-7 py-3.5 rounded  cursor-pointer">
+        Learn more
+      </button>
     </div>
-    <div>
-        <img src="./img/ella y el 2.svg" alt="">
-        <h3>2,245,341</h3>
-        <p>Members</p>
+  </div>
+</section>
+
+ <!-- seccion 5 -->
+<section class="bg-gray-50 py-16">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-10">
+
+    <!-- Columna izquierda: Título y subtítulo -->
+    <div class="w-full md:w-1/2">
+      <h2 class="text-3xl md:text-4xl font-bold text-D-grey leading-tight">
+        Helping a local <br>
+        <span class="text-green-600">business reinvent itself</span>
+      </h2>
+      <p class="mt-2 text-sm text-D-grey">
+        We reached here with our hard work and dedication
+      </p>
     </div>
-     <div>
-        <img src="./img/ella y el 2.svg" alt="">
-        <h3>46,328</h3>
-        <p>Clubs</p>
+
+    <!-- Columna derecha: Cuadrícula 2x2 de estadísticas -->
+    <div class="w-full md:w-1/2 grid grid-cols-1 sm:grid-cols-2 gap-8">
+
+      <!-- Estadística 1 -->
+      <div class="flex items-center gap-4">
+        <img src="./img/helping members1.svg" alt="" class="w-10 h-10 object-contain" />
+        <div>
+          <p class="text-2xl font-bold  text-D-grey">2,245,341</p>
+          <p class="text-sm text-D-grey">Members</p>
+        </div>
+      </div>
+
+      <!-- Estadística 2 -->
+      <div class="flex items-center gap-4">
+        <img src="./img/helping clubs 3.svg" alt="" class="w-10 h-10 object-contain">
+        <div>
+          <p class="text-2xl font-bold text-D-grey">46,328</p>
+          <p class="text-sm text-D-grey">Clubs</p>
+        </div>
+      </div>
+
+      <!-- Estadística 3 -->
+      <div class="flex items-center gap-4">
+        <img src="./img/helping events 2.svg" alt="" class="w-10 h-10 object-contain">
+        <div>
+          <p class="text-2xl font-bold text-D-grey">828,867</p>
+          <p class="text-sm text-D-grey">Event Bookings</p>
+        </div>
+      </div>
+
+      <!-- Estadística 4 -->
+      <div class="flex items-center gap-4">
+        <img src="./img/helping pay 4.svg" alt="" class="w-10 h-10 object-contain" />
+        <div>
+          <p class="text-2xl font-bold text-gray-700">1,926,436</p>
+          <p class="text-sm text-D-grey">Payments</p>
+        </div>
+      </div>
+
     </div>
-     <div>
-        <img src="./img/ella y el 2.svg" alt="">
-        <h3>828,867</h3>
-        <p>Event Bookings</p>
-    </div>
-     <div>
-        <img src="./img/ella y el 2.svg" alt="">
-        <h3>1,926,436</h3>
-        <p>Payments</p>
-    </div>
+
+  </div>
 </section>
 
 <!-- seccion 6-->
- <section>
-    <div>
-        <img src="./img/celular.svg" alt="">
+ <section class="bg-white py-16">
+     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-10 lg:gap-16">
+    <div class="w-full md:w-1/2 flex justify-center">
+        <img src="./img/celular.svg" alt="" class="w-full max-w-md h-auto object-contain" />
     </div>
-    <div>
-      <h2>How to design your site footer like we did</h2>
-        <p>Donec a eros justo. Fusce egestas tristique ultrices. Nam tempor, augue nec tincidunt molestie, massa nunc varius arcu, at scelerisque elit erat a magna. Donec quis erat at libero ultrices mollis. In hac habitasse platea dictumst. Vivamus vehicula leo dui, at porta nisi facilisis finibus. In euismod augue vitae nisi ultricies, non aliquet urna tincidunt. Integer in nisi eget nulla commodo faucibus efficitur quis massa. Praesent felis est, finibus et nisi ac, hendrerit venenatis libero. Donec consectetur faucibus ipsum id gravida.</p>
-        <button>Learn more</button>
+    <div class="w-full md:w-1/2 text-left">
+      <h2 class="text-3xl md:text-4xl font-bold text-D-grey leading-tight">How to design your site footer like we did</h2>
+        <p class=" mt-4 text-sm text-D-greyD-grey leading-relaxed"></p>Donec a eros justo. Fusce egestas tristique ultrices. Nam tempor, augue nec tincidunt molestie, massa nunc varius arcu, at scelerisque elit erat a magna. Donec quis erat at libero ultrices mollis. In hac habitasse platea dictumst. Vivamus vehicula leo dui, at porta nisi facilisis finibus. In euismod augue vitae nisi ultricies, non aliquet urna tincidunt. Integer in nisi eget nulla commodo faucibus efficitur quis massa. Praesent felis est, finibus et nisi ac, hendrerit venenatis libero. Donec consectetur faucibus ipsum id gravida.</p>
+        <button class="bg-primary font-medium text-white rounded px-5 py-2.5 mt-4 hover:bg-D-grey cursor-pointer">Learn more</button>
     </div>
+    </div> 
    </section>
 <!-- seccion 7-->
  <section>
@@ -202,10 +258,10 @@
 <footer>
     <section>
         <h2>Pellentesque suscipit fringilla libero eu.</h2>
-        <button>Get a Demo -> </button>
+        <button class="bg-primary font-medium px-5 py-2.5 text-white rounded-md inline-block hover:bg-D-grey">Get a Demo -> </button>
     </section>
 
-<section>
+<section class="bg-black" >
     <div>
         <img src="./img/Logo.svg" alt="Logo Nexcent">
          <p>Copyright © 2020 Nexcent ltd.</p>
